@@ -1,0 +1,284 @@
+{
+  "nav": {
+    "home": "Home",
+    "products": "Products",
+    "catalog": "Catalog",
+    "about": "About",
+    "contact": "Contact"
+  },
+  "hero": {
+    "title": "Traditional Dried Fish",
+    "subtitle": "Crafted with passion using time-honored drying techniques passed down through generations",
+    "cta": "Explore Our Products",
+    "badge": "Premium Quality",
+    "contactUs": "Contact Us"
+  },
+  "catalog": {
+    "title": "Our Product Catalog",
+    "subtitle": "Explore our complete selection of premium fish products, from traditional dried fish to artisanal jar marinades",
+    "badge": "Full Collection",
+    "searchPlaceholder": "Search products...",
+    "categoriesTitle": "Categories",
+    "filterBy": "Filter",
+    "showing": "Showing {{count}} products",
+    "filters": {
+      "title": "Filters",
+      "selected": "Selected",
+      "clear": "Clear filters",
+      "categoriesLabel": "Categories"
+    },
+    "sort": {
+      "default": "Default",
+      "nameAsc": "Name A-Z",
+      "nameDesc": "Name Z-A",
+      "category": "By Category"
+    },
+    "noProducts": "No products found matching your criteria",
+    "resetFilters": "Reset Filters",
+    "categories": {
+      "all": "All Products",
+      "dried": "Dried Fish",
+      "smoked": "Smoked Fish",
+      "marinades": "Jar Marinades",
+      "deli": "Fish Deli",
+      "frozen": "Frozen Fish"
+    },
+    "badges": {
+      "dried": "Dried",
+      "smoked": "Smoked",
+      "jar": "Jar",
+      "deli": "Deli"
+    },
+    "quickView": {
+      "description": "Description",
+      "category": "Category",
+      "close": "Close"
+    },
+    "products": {
+      "szczupak": {
+        "name": "Dried Fish 'Salmon & Trout Snacks'",
+        "description": "Premium salmon and trout snacks, perfect for a healthy protein-rich treat"
+      },
+      "karp": {
+        "name": "Dried Fish 'Zander Roe'",
+        "description": "Traditional dried zander roe prepared using proven methods, a gourmet delicacy"
+      },
+      "okon": {
+        "name": "Dried Fish 'Dried Tuna'",
+        "description": "Delicate dried tuna with a subtle taste, perfect for a healthy snack"
+      },
+      "ryby_suszone_luz": {
+        "name": "Dried Fish Bulk",
+        "description": "Premium assortment of dried fish varieties presented on natural wood, including salmon jerky strips and cured fish fillets"
+      },
+      "marlin_suszony": {
+        "name": "Smoked Fish 'Cold-Smoked Marlin Loin'",
+        "description": "Artisanal cold-smoked marlin loin, hand-tied with traditional twine for authentic flavor and presentation"
+      },
+      "wegorz_sos": {
+        "name": "Eel in Own Sauce",
+        "description": "Delicate eel in a savory natural sauce"
+      },
+      "wegorz_galareta": {
+        "name": "Eel in Aspic",
+        "description": "Traditional eel preserved in clear aspic"
+      },
+      "szczupak_galareta": {
+        "name": "Pike Fillet in Aspic",
+        "description": "Premium pike fillet in delicate aspic"
+      },
+      "sum_pieca": {
+        "name": "Oven-Baked Catfish",
+        "description": "Richly flavored catfish baked to perfection"
+      },
+      "sielawa_imbir": {
+        "name": "Vendace with Ginger",
+        "description": "Vendace with aromatic ginger notes"
+      },
+      "sieja_dzwonka": {
+        "name": "Whitefish Rings",
+        "description": "Tender whitefish cut in traditional rings"
+      },
+      "sandacz_galareta": {
+        "name": "Zander Fillet in Aspic",
+        "description": "Premium zander in crystal-clear aspic"
+      },
+      "ryby_mazur": {
+        "name": "Masurian Fish Mix",
+        "description": "Assorted traditional Masurian fish"
+      },
+      "pstrag_galareta": {
+        "name": "Trout Fillet in Aspic",
+        "description": "Fresh trout preserved in fine aspic"
+      },
+      "pstrag_dzwonka": {
+        "name": "Trout Rings",
+        "description": "Delicate trout cut into rings"
+      },
+      "okon_galareta": {
+        "name": "Perch Fillet in Aspic",
+        "description": "Tender perch fillet in aspic"
+      },
+      "leszcz_filet": {
+        "name": "Bream Fillet with Lovage",
+        "description": "Bream fillet with aromatic lovage"
+      },
+      "karp_galareta": {
+        "name": "Carp Fillet in Aspic",
+        "description": "Traditional carp with parsley in aspic"
+      },
+      "szynka_rybna": {
+        "name": "Fish Ham",
+        "description": "Premium fish ham with aromatic spices, sliced to perfection"
+      },
+      "salceson_rybny": {
+        "name": "Fish Head Cheese",
+        "description": "Traditional fish head cheese made with carefully selected fish"
+      },
+      "pstrag_wedzony": {
+        "name": "Smoked Trout",
+        "description": "Delicate smoked trout with a rich, smoky aroma and tender flesh"
+      },
+      "wegorz_wedzony": {
+        "name": "Smoked Eel",
+        "description": "Premium smoked eel, a Masurian delicacy with buttery texture"
+      },
+      "losos_wedzony": {
+        "name": "Smoked Salmon",
+        "description": "Classic cold-smoked salmon with silky texture and refined taste"
+      },
+      "makrela_wedzona": {
+        "name": "Smoked Mackerel",
+        "description": "Golden-smoked mackerel with robust flavor and firm texture"
+      },
+      "poledwica_marlin": {
+        "name": "Cold-Smoked Marlin Loin – Slices",
+        "description": "Premium cold-smoked marlin loin, sliced into delicate portions"
+      },
+      "poledwica_tunczyk": {
+        "name": "Cold-Smoked Tuna Loin – Slices",
+        "description": "Delicate cold-smoked tuna loin, sliced for elegant presentation"
+      },
+      "pstrag_pieczony": {
+        "name": "Baked Trout Fillet",
+        "description": "Juicy baked trout fillet seasoned with Korean gochugaru pepper"
+      },
+      "pstrag_filet_slodko_ostry": {
+        "name": "Traditionally Smoked Trout Fillet Sweet & Spicy",
+        "description": "Traditionally smoked trout fillet with a unique sweet and spicy seasoning blend"
+      },
+      "wegorz_wedzony": {
+        "name": "Smoked Eel",
+        "description": "Premium smoked eel, a Masurian delicacy with buttery texture and rich aroma"
+      },
+      "szczupak_filet_wedzony": {
+        "name": "Pike Fillet from Masurian Lakes – Hot Smoked",
+        "description": "Pike fillet from the Masurian Lakes hot-smoked using traditional artisanal methods"
+      },
+      "tunczyk_poledwica_zimno": {
+        "name": "Cold-Smoked Tuna Loin",
+        "description": "Premium cold-smoked tuna loin, hand-tied with traditional twine"
+      },
+      "pstrag_wedzony_caly": {
+        "name": "Whole Smoked Trout",
+        "description": "Whole trout smoked using traditional methods, with golden skin and delicate flesh"
+      },
+      "pstrag_dzwonka_wedzona": {
+        "name": "Smoked Trout Steaks",
+        "description": "Smoked trout steaks, juicy slices with intense flavor"
+      },
+      "szczupak_mrozony": {
+        "name": "Frozen Pike",
+        "description": "Premium frozen pike from the Masurian Lakes, flash-frozen for freshness"
+      },
+      "karp_mrozony": {
+        "name": "Frozen Carp",
+        "description": "Fresh carp flash-frozen to preserve its natural flavor and texture"
+      },
+      "okon_mrozony": {
+        "name": "Frozen Perch",
+        "description": "Delicate perch flash-frozen at peak freshness for year-round enjoyment"
+      },
+      "sandacz_mrozony": {
+        "name": "Frozen Zander",
+        "description": "Premium zander flash-frozen to lock in its mild, sweet flavor"
+      }
+    }
+  },
+  "about": {
+    "title": "About Us",
+    "subtitle": "Family Tradition Since 2000",
+    "intro": "PRZETWÓRSTWO I WĘDZENIE RYB MAŁGORZATA DZIERŻYŃSKA has been operating since 2000. It is a family-owned company specializing in the processing of freshwater fish and seafood.",
+    "location": "The facility is located in the picturesque Masurian Lake District, in the village of Sędki, near Ełk, combining many years of tradition with modern production standards and full compliance with European Union requirements.",
+    "award": "The company is well known and highly regarded throughout Poland and is a winner of the 21st edition of the nationwide competition \"Sposób na Sukces\".",
+    "tradition": "Our business is based on tradition and natural recipes that do not include flavor enhancers, preservatives, or artificial colorings.",
+    "quality": "We place great importance on product quality, which is why we use only trusted and proven raw materials in our production process.",
+    "customers": "Our customers include large retail chains, wholesalers, and shops. At our headquarters, there is also a company store, where we warmly welcome individual customers.",
+    "badges": {
+      "established": "Est. 2000",
+      "artisan": "Artisan Crafted",
+      "sustainable": "Sustainably Sourced"
+    }
+  },
+  "contact": {
+    "title": "Get in Touch",
+    "subtitle": "Have questions about our products or want to place an order? We would love to hear from you.",
+    "form": {
+      "name": "Your Name",
+      "namePlaceholder": "Enter your full name",
+      "email": "Email Address",
+      "emailPlaceholder": "your@email.com",
+      "message": "Your Message",
+      "messagePlaceholder": "Tell us what is on your mind...",
+      "submit": "Send Message",
+      "sending": "Sending..."
+    },
+    "success": "Thank you! Your message has been sent successfully. We will get back to you soon.",
+    "error": "Something went wrong. Please try again later.",
+    "info": {
+      "response": "We typically respond within 24 hours",
+      "phone": "+48 123 456 789",
+      "email": "kontakt@rybyzmazur.pl",
+      "address": "Sędki 4B, 19-300 Ełk, Poland"
+    }
+  },
+  "sourcing": {
+    "title": "Global Fish Sourcing",
+    "subtitle": "We source premium fish from trusted partners worldwide 🌎",
+    "imageAlt": "World map showing our global fish sourcing network",
+    "regions": {
+      "northAmerica": "North America",
+      "europe": "Europe",
+      "asia": "Asia",
+      "local": "Local"
+    },
+    "countries": {
+      "canada": "Canada (Great Lakes)",
+      "usa": "USA",
+      "netherlands": "Netherlands",
+      "germany": "Germany",
+      "norway": "Norway",
+      "denmark": "Denmark",
+      "spain": "Spain",
+      "china": "China",
+      "masuria": "Masurian Lakes"
+    }
+  },
+  "location": {
+    "title": "Our Location",
+    "subtitle": "Visit our facility"
+  },
+  "footer": {
+    "tagline": "Premium dried fish from the Masurian Lakes — crafted with tradition, delivered with care.",
+    "quickLinks": "Quick Links",
+    "connect": "Connect With Us",
+    "newsletter": {
+      "title": "Stay Updated",
+      "placeholder": "Enter your email",
+      "button": "Subscribe"
+    },
+    "copyright": "All rights reserved.",
+    "privacy": "Privacy Policy",
+    "terms": "Terms of Service"
+  }
+}

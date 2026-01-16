@@ -1,0 +1,284 @@
+{
+  "nav": {
+    "home": "Strona Główna",
+    "products": "Produkty",
+    "catalog": "Katalog",
+    "about": "O Nas",
+    "contact": "Kontakt"
+  },
+  "hero": {
+    "title": "Tradycyjne Ryby Suszone",
+    "subtitle": "Tworzone z pasją przy użyciu sprawdzonych technik suszenia przekazywanych z pokolenia na pokolenie",
+    "cta": "Odkryj Nasze Produkty",
+    "badge": "Najwyższa Jakość",
+    "contactUs": "Kontakt"
+  },
+  "catalog": {
+    "title": "Nasz Katalog Produktów",
+    "subtitle": "Odkryj naszą pełną ofertę premium ryb, od tradycyjnych ryb suszonych po rzemieślnicze marynaty w słoikach",
+    "badge": "Pełna Kolekcja",
+    "searchPlaceholder": "Szukaj produktów...",
+    "categoriesTitle": "Kategorie",
+    "filterBy": "Filtruj",
+    "showing": "Wyświetlanie {{count}} produktów",
+    "filters": {
+      "title": "Filtry",
+      "selected": "Wybrano",
+      "clear": "Wyczyść",
+      "categoriesLabel": "Kategorie"
+    },
+    "sort": {
+      "default": "Domyślnie",
+      "nameAsc": "Nazwa A-Z",
+      "nameDesc": "Nazwa Z-A",
+      "category": "Wg Kategorii"
+    },
+    "noProducts": "Nie znaleziono produktów spełniających kryteria",
+    "resetFilters": "Zresetuj Filtry",
+    "categories": {
+      "all": "Wszystkie Produkty",
+      "dried": "Suszone Ryby",
+      "smoked": "Wędzone Ryby",
+      "marinades": "Marynaty w Słoikach",
+      "deli": "Garmażerka Rybna",
+      "frozen": "Ryby Mrożone"
+    },
+    "badges": {
+      "dried": "Suszone",
+      "smoked": "Wędzone",
+      "jar": "Słoik",
+      "deli": "Garmażerka"
+    },
+    "quickView": {
+      "description": "Opis",
+      "category": "Kategoria",
+      "close": "Zamknij"
+    },
+    "products": {
+      "szczupak": {
+        "name": "Suszone Ryby 'Snacki z Łososia i Pstrąga'",
+        "description": "Premium snacki z łososia i pstrąga, idealne jako zdrowa, bogata w białko przekąska"
+      },
+      "karp": {
+        "name": "Suszone Ryby 'Ikra z Sandacza Suszona'",
+        "description": "Tradycyjna ikra z sandacza suszona według sprawdzonych metod, delikatesowy przysmak"
+      },
+      "okon": {
+        "name": "Suszone Ryby 'Tuńczyk Suszony'",
+        "description": "Delikatny suszony tuńczyk o subtelnym smaku, idealny jako zdrowa przekąska"
+      },
+      "ryby_suszone_luz": {
+        "name": "Suszone Ryby Luz",
+        "description": "Premium asortyment suszonych ryb prezentowany na naturalnym drewnie, w tym paski z łososia jerky i peklowane filety rybne"
+      },
+      "marlin_suszony": {
+        "name": "Wędzona Ryby 'Marlin Polędwica Wędzona na Zimno'",
+        "description": "Rzemieślnicza polędwica z marlina wędzona na zimno, wiązana tradycyjnym sznurkiem dla autentycznego smaku"
+      },
+      "wegorz_sos": {
+        "name": "Węgorz w sosie własnym",
+        "description": "Delikatny węgorz w naturalnym sosie"
+      },
+      "wegorz_galareta": {
+        "name": "Węgorz w galarecie",
+        "description": "Tradycyjny węgorz w klarownej galarecie"
+      },
+      "szczupak_galareta": {
+        "name": "Szczupak filet w galarecie",
+        "description": "Premium filet szczupaka w delikatnej galarecie"
+      },
+      "sum_pieca": {
+        "name": "Sum z pieca",
+        "description": "Bogaty w smaku sum pieczony do perfekcji"
+      },
+      "sielawa_imbir": {
+        "name": "Sielawa z imbirem",
+        "description": "Sielawa z aromatycznym imbirem"
+      },
+      "sieja_dzwonka": {
+        "name": "Sieja dzwonka",
+        "description": "Delikatna sieja krojona w tradycyjne dzwonka"
+      },
+      "sandacz_galareta": {
+        "name": "Sandacz filet w galarecie",
+        "description": "Premium sandacz w krystalicznej galarecie"
+      },
+      "ryby_mazur": {
+        "name": "Ryby z Mazur mix",
+        "description": "Zestaw tradycyjnych ryb mazurskich"
+      },
+      "pstrag_galareta": {
+        "name": "Pstrąg filet w galarecie",
+        "description": "Świeży pstrąg w delikatnej galarecie"
+      },
+      "pstrag_dzwonka": {
+        "name": "Pstrąg dzwonka",
+        "description": "Delikatny pstrąg krojony w dzwonka"
+      },
+      "okon_galareta": {
+        "name": "Okoń filet w galarecie",
+        "description": "Delikatny filet okonia w galarecie"
+      },
+      "leszcz_filet": {
+        "name": "Leszcz filet z lubczykiem",
+        "description": "Filet leszcza z aromatycznym lubczykiem"
+      },
+      "karp_galareta": {
+        "name": "Karp filet w galarecie",
+        "description": "Tradycyjny karp z pietruszką w galarecie"
+      },
+      "szynka_rybna": {
+        "name": "Szynka Rybna",
+        "description": "Premium szynka rybna z aromatycznymi przyprawami, perfekcyjnie pokrojona"
+      },
+      "salceson_rybny": {
+        "name": "Salceson Rybny",
+        "description": "Tradycyjny salceson rybny z starannie wyselekcjonowanych ryb"
+      },
+      "pstrag_wedzony": {
+        "name": "Pstrąg Wędzony",
+        "description": "Delikatny wędzony pstrąg o bogatym, dymnym aromacie i kruchym mięsie"
+      },
+      "wegorz_wedzony": {
+        "name": "Węgorz Wędzony",
+        "description": "Premium wędzony węgorz, mazurski przysmak o maślanej konsystencji"
+      },
+      "losos_wedzony": {
+        "name": "Łosoś Wędzony",
+        "description": "Klasyczny łosoś wędzony na zimno o jedwabistej teksturze i wyrafinowanym smaku"
+      },
+      "makrela_wedzona": {
+        "name": "Makrela Wędzona",
+        "description": "Złocista wędzona makrela o wyrazistym smaku i jędrnej konsystencji"
+      },
+      "poledwica_marlin": {
+        "name": "Polędwica z Marlina Wędzona na Zimno – Plastry",
+        "description": "Premium polędwica z marlina wędzona na zimno, krojona w delikatne plastry"
+      },
+      "poledwica_tunczyk": {
+        "name": "Polędwica z Tuńczyka Wędzona na Zimno – Plastry",
+        "description": "Delikatna polędwica z tuńczyka wędzona na zimno, krojona w plastry"
+      },
+      "pstrag_pieczony": {
+        "name": "Pstrąg Filet Pieczony",
+        "description": "Soczysty filet z pstrąga pieczony z koreańską papryczką gochugaru"
+      },
+      "pstrag_filet_slodko_ostry": {
+        "name": "Pstrąg Filet Tradycyjnie Wędzony Słodko-Ostry",
+        "description": "Pstrąg filet tradycyjnie wędzony z wyjątkową mieszanką słodko-ostrych przypraw"
+      },
+      "wegorz_wedzony": {
+        "name": "Węgorz Wędzony",
+        "description": "Premium węgorz wędzony, mazurski przysmak o maślanej konsystencji i bogatym aromacie"
+      },
+      "szczupak_filet_wedzony": {
+        "name": "Szczupak Filet z Mazurskich Jezior – Wędzony na Gorąco",
+        "description": "Filet szczupaka z Jezior Mazurskich wędzony na gorąco, tradycyjny rzemieślniczy produkt"
+      },
+      "tunczyk_poledwica_zimno": {
+        "name": "Tuńczyk Polędwica Wędzona na Zimno",
+        "description": "Premium polędwica z tuńczyka wędzona na zimno, wiązana tradycyjnym sznurkiem"
+      },
+      "pstrag_wedzony_caly": {
+        "name": "Pstrąg Wędzony Cały",
+        "description": "Cały pstrąg wędzony tradycyjną metodą, o złocistej skórce i delikatnym mięsie"
+      },
+      "pstrag_dzwonka_wedzona": {
+        "name": "Pstrąg Dzwonka Wędzona",
+        "description": "Wędzone dzwonka z pstrąga, soczyste plastry o intensywnym smaku"
+      },
+      "szczupak_mrozony": {
+        "name": "Szczupak Mrożony",
+        "description": "Premium mrożony szczupak z Jezior Mazurskich, szybko zamrożony dla świeżości"
+      },
+      "karp_mrozony": {
+        "name": "Karp Mrożony",
+        "description": "Świeży karp szybko zamrożony dla zachowania naturalnego smaku i tekstury"
+      },
+      "okon_mrozony": {
+        "name": "Okoń Mrożony",
+        "description": "Delikatny okoń zamrożony w szczytowej świeżości do całorocznego spożycia"
+      },
+      "sandacz_mrozony": {
+        "name": "Sandacz Mrożony",
+        "description": "Premium sandacz szybko zamrożony dla zachowania łagodnego, słodkiego smaku"
+      }
+    }
+  },
+  "about": {
+    "title": "O Nas",
+    "subtitle": "Rodzinna Tradycja od 2000 roku",
+    "intro": "Firma PRZETWÓRSTWO I WĘDZENIE RYB MAŁGORZATA DZIERŻYŃSKA istnieje od 2000 roku. Jest to przedsiębiorstwo rodzinne, zajmujące się przetwórstwem ryb słodkowodnych oraz owoców morza.",
+    "location": "Zakład znajduje się w malowniczym położeniu w Krainie Wielkich Jezior Mazurskich, we wsi Sędki, w pobliżu Ełku, i łączy w sobie zarówno tradycję wieloletniej działalności, jak i nowoczesność, spełniając wszelkie obowiązujące wymogi unijne.",
+    "award": "Firma jest znana i doceniana w całym kraju — jesteśmy laureatem XXI edycji ogólnopolskiego konkursu \"Sposób na Sukces\".",
+    "tradition": "Naszą działalność opieramy na tradycji oraz naturalnych recepturach, które nie przewidują stosowania polepszaczy smaku, konserwantów ani sztucznych barwników.",
+    "quality": "Cenimy sobie wysoką jakość wyrobów, dlatego w procesie produkcji wykorzystujemy wyłącznie sprawdzone i znane surowce.",
+    "customers": "Naszymi klientami są duże sieci handlowe, hurtownie oraz sklepy. Przy siedzibie firmy znajduje się również sklep firmowy, do którego serdecznie zapraszamy klientów indywidualnych.",
+    "badges": {
+      "established": "Zał. 2000",
+      "artisan": "Rzemieślnicze",
+      "sustainable": "Zrównoważone"
+    }
+  },
+  "contact": {
+    "title": "Skontaktuj się",
+    "subtitle": "Masz pytania dotyczące naszych produktów lub chcesz złożyć zamówienie? Chętnie Cię wysłuchamy.",
+    "form": {
+      "name": "Twoje Imię",
+      "namePlaceholder": "Wpisz swoje pełne imię",
+      "email": "Adres Email",
+      "emailPlaceholder": "twoj@email.com",
+      "message": "Twoja Wiadomość",
+      "messagePlaceholder": "Powiedz nam, co masz na myśli...",
+      "submit": "Wyślij Wiadomość",
+      "sending": "Wysyłanie..."
+    },
+    "success": "Dziękujemy! Twoja wiadomość została wysłana pomyślnie. Odpowiemy wkrótce.",
+    "error": "Coś poszło nie tak. Spróbuj ponownie później.",
+    "info": {
+      "response": "Zazwyczaj odpowiadamy w ciągu 24 godzin",
+      "phone": "+48 123 456 789",
+      "email": "kontakt@rybyzmazur.pl",
+      "address": "Sędki 4B, 19-300 Ełk, Polska"
+    }
+  },
+  "sourcing": {
+    "title": "Globalne Źródła Ryb",
+    "subtitle": "Pozyskujemy najwyższej jakości ryby od zaufanych partnerów na całym świecie 🌎",
+    "imageAlt": "Mapa świata pokazująca naszą globalną sieć pozyskiwania ryb",
+    "regions": {
+      "northAmerica": "Ameryka Północna",
+      "europe": "Europa",
+      "asia": "Azja",
+      "local": "Lokalne"
+    },
+    "countries": {
+      "canada": "Kanada (Wielkie Jeziora)",
+      "usa": "USA",
+      "netherlands": "Holandia",
+      "germany": "Niemcy",
+      "norway": "Norwegia",
+      "denmark": "Dania",
+      "spain": "Hiszpania",
+      "china": "Chiny",
+      "masuria": "Jeziora Mazurskie"
+    }
+  },
+  "location": {
+    "title": "Nasza Lokalizacja",
+    "subtitle": "Odwiedź nasz zakład"
+  },
+  "footer": {
+    "tagline": "Premium suszone ryby z Jezior Mazurskich — tworzone z tradycją, dostarczane z troską.",
+    "quickLinks": "Szybkie Linki",
+    "connect": "Połącz się z Nami",
+    "newsletter": {
+      "title": "Bądź na bieżąco",
+      "placeholder": "Wpisz swój email",
+      "button": "Subskrybuj"
+    },
+    "copyright": "Wszelkie prawa zastrzeżone.",
+    "privacy": "Polityka Prywatności",
+    "terms": "Regulamin"
+  }
+}
